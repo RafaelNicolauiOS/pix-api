@@ -1,6 +1,15 @@
 {
   "execucoes": [
     {
+      "id": "20261209-194139",
+      "titulo": null,
+      "origem": "noturno",
+      "inicio": "2026-12-09T19:41:39Z",
+      "dataReferencia": null,
+      "rc": 8,
+      "situacao": "FALHA NA EXTRACAO"
+    },
+    {
       "id": "20261208-172727",
       "titulo": null,
       "origem": "noturno",
@@ -388,5 +397,5 @@
       "situacao": "OK"
     }
   ],
-  "atualizadoEm": "2026-12-08T17:39:57Z"
+  "atualizadoEm": "2026-12-09T19:54:09Z"
 }
