@@ -1,6 +1,15 @@
 {
   "execucoes": [
     {
+      "id": "20261226-120724",
+      "titulo": null,
+      "origem": "noturno",
+      "inicio": "2026-12-26T12:07:24Z",
+      "dataReferencia": null,
+      "rc": 8,
+      "situacao": "FALHA NA EXTRACAO"
+    },
+    {
       "id": "20261225-125001",
       "titulo": null,
       "origem": "noturno",
@@ -530,16 +539,7 @@
       "dataReferencia": "2026-10-26",
       "rc": 0,
       "situacao": "OK"
-    },
-    {
-      "id": "20261026-122915",
-      "titulo": "Primeira execução em produção",
-      "origem": "manual",
-      "inicio": "2026-10-26T12:29:15Z",
-      "dataReferencia": "2026-10-26",
-      "rc": 0,
-      "situacao": "OK"
     }
   ],
-  "atualizadoEm": "2026-12-25T13:01:01Z"
+  "atualizadoEm": "2026-12-26T12:19:54Z"
 }
