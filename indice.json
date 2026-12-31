@@ -1,6 +1,15 @@
 {
   "execucoes": [
     {
+      "id": "20261231-134023",
+      "titulo": null,
+      "origem": "noturno",
+      "inicio": "2026-12-31T13:40:23Z",
+      "dataReferencia": null,
+      "rc": 8,
+      "situacao": "FALHA NA EXTRACAO"
+    },
+    {
       "id": "20261230-132426",
       "titulo": null,
       "origem": "noturno",
@@ -530,16 +539,7 @@
       "dataReferencia": "2026-10-31",
       "rc": 0,
       "situacao": "OK"
-    },
-    {
-      "id": "20261031-112517",
-      "titulo": null,
-      "origem": "noturno",
-      "inicio": "2026-10-31T11:25:17Z",
-      "dataReferencia": "2026-10-30",
-      "rc": 0,
-      "situacao": "OK"
     }
   ],
-  "atualizadoEm": "2026-12-30T13:36:56Z"
+  "atualizadoEm": "2026-12-31T13:52:53Z"
 }
