@@ -1,0 +1,30 @@
+{
+  "id": "20270101-141114",
+  "titulo": null,
+  "origem": "noturno",
+  "api": "https://pix-api-vfy6.onrender.com",
+  "inicio": "2027-01-01T14:11:14Z",
+  "fim": "2027-01-01T14:23:44Z",
+  "dataReferencia": null,
+  "rc": 8,
+  "situacao": "FALHA NA EXTRACAO",
+  "passos": [
+    {
+      "nome": "STEP010",
+      "descricao": "Extração do movimento da API",
+      "inicio": "2027-01-01T14:11:14Z",
+      "duracaoMs": 750120,
+      "rc": 8
+    },
+    {
+      "nome": "STEP030",
+      "descricao": "Publicação para o painel",
+      "inicio": "2027-01-01T14:23:44Z",
+      "duracaoMs": 20,
+      "rc": 0
+    }
+  ],
+  "arquivos": [
+    "JOBLOG.TXT"
+  ]
+}
